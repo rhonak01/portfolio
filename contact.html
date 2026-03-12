@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Nabaraj Bishwakarma</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner container">
+      <div class="site-title">Nabaraj Bishwakarma</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h2>Contact</h2>
+
+    <div class="contact-flex">
+      <div class="contact-info">
+        <h3>Get in touch</h3>
+        <p><strong>Name:</strong> Nabaraj Bishwakarma</p>
+        <p><strong>Email:</strong> <a href="nabaraj20644@gmail.com">your-email@example.com</a></p>
+        <p><strong>Phone:</strong> +977-9702090959</p>
+        <p><strong>Social:</strong>  <a href="https://github.com/rhonak01">GitHub</a></p>
+      </div>
+
+      <div class="contact-form">
+        <form action="#" method="post" enctype="multipart/form-data" novalidate>
+          <div class="form-row">
+            <label for="name">Full Name*</label>
+            <div class="field"><input id="name" name="name" type="text" placeholder="Your Name" required></div>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email*</label>
+            <div class="field"><input id="email" name="email" type="email" placeholder="your-email@example.com" required></div>
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Phone</label>
+            <div class="field"><input id="phone" name="phone" type="tel" placeholder="+977-XXXXXXXXX"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <div class="field"><input id="subject" name="subject" type="text" placeholder="Subject"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="website">Portfolio URL</label>
+            <div class="field"><input id="website" name="website" type="url" placeholder="https://"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="date">Date of Inquiry</label>
+            <div class="field"><input id="date" name="date" type="date"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="age">Your Age</label>
+            <div class="field"><input id="age" name="age" type="number" min="16" max="60"></div>
+          </div>
+
+          <fieldset style="margin-bottom:12px;">
+            <div class="small-label">Preferred Contact Method</div>
+            <label><input type="radio" name="preferred" id="contactEmail" value="Email"> Email</label>
+            &nbsp;
+            <label><input type="radio" name="preferred" id="contactPhone" value="Phone"> Phone</label>
+            &nbsp;
+            <label><input type="radio" name="preferred" id="contactBoth" value="Both"> Both</label>
+          </fieldset>
+
+          <fieldset style="margin-bottom:12px;">
+            <div class="small-label">Topics of Interest</div>
+            <label><input type="checkbox" name="topic" value="WebDesign"> Web Design</label>
+            &nbsp;
+            <label><input type="checkbox" name="topic" value="Programming"> Programming</label>
+            &nbsp;
+            <label><input type="checkbox" name="topic" value="UIUX"> UI/UX</label>
+            &nbsp;
+            <label><input type="checkbox" name="topic" value="Other"> Other</label>
+          </fieldset>
+
+          <div class="form-row">
+            <label for="referral">How did you find me?</label>
+            <div class="field">
+              <select id="referral" name="referral">
+                <option value="">Select</option>
+                <option>Google</option>
+                <option>GitHub</option>
+                <option>LinkedIn</option>
+                <option>Referral</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="priority">Priority (1-5)</label>
+            <div class="field"><input id="priority" name="priority" type="range" min="1" max="5" value="3"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="attachment">Attach a file</label>
+            <div class="field"><input id="attachment" name="attachment" type="file"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="favcolor">Favourite color</label>
+            <div class="field"><input id="favcolor" name="favcolor" type="color" value="#0b6e4f"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message*</label>
+            <div class="field"><textarea id="message" name="message" rows="6" required placeholder="Write your message..."></textarea></div>
+          </div>
+
+          <div class="form-row">
+            <label for="agree">Terms*</label>
+            <div class="field"><label><input id="agree" name="agree" type="checkbox" required> I agree to the terms and conditions</label></div>
+          </div>
+
+          <div class="button-row">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner container">
+      <div>&copy; Nabaraj 2026</div>
+      <div><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://github.com" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </footer>
+</body>
+</html>
